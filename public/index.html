@@ -1,0 +1,99 @@
+<!DOCTYOE html>
+<html>
+
+<head>
+	<meta charset='utf-8'>
+	<title>Schottky-Signal Tips</title>
+	<link rel="shortcut icon" type="image/x-icon" href="/dist/favicon-32.png">
+</head>
+
+<style>
+ body{
+   font-family: Consolas, Menlo, monospace;
+ }
+
+ div.container {
+	width: 900px;
+	margin: 10px auto;
+ }
+ div.item {
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	width: 33%
+	height: 200px;
+	border: 0px solid black;
+	float: left;
+ }
+ div.container:after{
+	display: block;
+	clear: both;
+	content: ".";
+	height: 0;
+	visibility: hidden;
+	display: block;
+ }
+
+ .gradient-divider {
+    height: 2px;
+    background: linear-gradient(to right, transparent, #ced4de, transparent);
+    margin: 20px 0;
+}
+
+a:link{
+	color: darkorange; 
+	background-color: transparent;
+	text-decoration: none;
+}
+a:hover{
+	color: red;
+	background-color: transparent;
+	text-decoration: underline;
+}
+a:active{
+	color: red;
+	background-color: transparent;
+	text-decoration: underline;
+}
+a:visited{
+	color: black;	
+	background-color: transparent;
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+	font-size: 20px;
+	font-weight: bolder;
+}
+
+
+</style>
+
+<body>
+
+<div>
+<h1 style="text-align: center;">Welcome to Signal-Tips Website for Schottky experiments at Storage Rings!</h1>
+
+<h2 style="text-align: center;">Topics for Signal Analysis(Internal pages):</h2>
+<ul style="text-align: center;">
+		<li><a href="/pages/SignalClipping.html">Signal Clipping</a><br /><span style="color:gray">If the reference level is too low for signal DAQ, then the signal clipping will occur.<br /> This page shows the spectrum of such a scenario.</span><br /><br /></li>
+</ul>
+
+<div class="gradient-divider"></div>
+
+<h2 style="text-align: center;">Experiment tools(External websites):</h2>
+<ul style="text-align: center;">
+		<li><a href="https://onlinetool-html.pages.dev/" target="_blank">Online Tools for Storage Ring Experiments</a><br /><span style="color:gray">(estimating ion transport efficiency, ion spectrum harmonic, ion storage lifetime, etc.)</span><br /><br /></li>
+		<li><a href="https://lpp-viewer.pages.dev/" target="_blank">Simulated Spectrum Generator for Storage Ring Experiments</a><br /><span style="color:gray">(generating revolution (times or frequencies) spectrum for ion in ring via LISECute++ files)</span><br /><br /></li>
+</ul>
+
+
+<div class="gradient-divider"></div>
+
+<p style="text-align:center; color:gray; font-size: 20px; font-weight: bolder;">(<a href="mailto:wangqian2016@impcas.ac.cn">Contact</a> | <a href="https://github.com/NanaVan/signal-tips/issues">Bug Reports</a> | <a href="https://signal-tips.pages.dev">Home</a> | Copyright 2025 Q.Wang)</p>
+</div>
+</body>
+
+
+</html>
