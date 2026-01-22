@@ -40,26 +40,48 @@
     margin: 20px 0;
 }
 
-a:link{
+.a-footnote:link{
 	color: darkorange; 
 	background-color: transparent;
 	text-decoration: none;
 }
-a:hover{
+.a-footnote:hover{
 	color: red;
 	background-color: transparent;
 	text-decoration: underline;
 }
-a:active{
+.a-footnote:active{
 	color: red;
 	background-color: transparent;
 	text-decoration: underline;
 }
-a:visited{
+.a-footnote:visited{
+	color: darkorange;	
+	background-color: transparent;
+	text-decoration: none;
+}
+
+.a-content:link{
+	color: black; 
+	background-color: transparent;
+	text-decoration: none;
+}
+.a-content:hover{
+	color: dimgray;
+	background-color: transparent;
+	text-decoration: underline;
+}
+.a-content:active{
+	color: dimgray;
+	background-color: transparent;
+	text-decoration: underline;
+}
+.a-content:visited{
 	color: black;	
 	background-color: transparent;
 	text-decoration: none;
 }
+
 
 li {
 	list-style: none;
@@ -77,21 +99,21 @@ li {
 
 <h2 style="text-align: center;">Topics for Signal Analysis(Internal pages):</h2>
 <ul style="text-align: center;">
-		<li><a href="/pages/SignalClipping.html">Signal Clipping</a><br /><span style="color:gray">If the reference level is too low for signal DAQ, then the signal clipping will occur.<br /> This page shows the spectrum of such a scenario.</span><br /><br /></li>
+		<li><a class="a-content" href="/pages/SignalClipping.html">Signal Clipping</a><br /><span style="color:gray">If the reference level is too low for signal DAQ, then the signal clipping will occur.<br /> This page shows the spectrum of such a scenario.</span><br /><br /></li>
 </ul>
 
 <div class="gradient-divider"></div>
 
 <h2 style="text-align: center;">Experiment tools(External websites):</h2>
 <ul style="text-align: center;">
-		<li><a href="https://onlinetool-html.pages.dev/" target="_blank">Online Tools for Storage Ring Experiments</a><br /><span style="color:gray">(estimating ion transport efficiency, ion spectrum harmonic, ion storage lifetime, etc.)</span><br /><br /></li>
-		<li><a href="https://lpp-viewer.pages.dev/" target="_blank">Simulated Spectrum Generator for Storage Ring Experiments</a><br /><span style="color:gray">(generating revolution (times or frequencies) spectrum for ion in ring via LISECute++ files)</span><br /><br /></li>
+		<li><a class="a-content" href="https://onlinetool-html.pages.dev/" target="_blank">Online Tools for Storage Ring Experiments</a><br /><span style="color:gray">(estimating ion transport efficiency, ion spectrum harmonic, ion storage lifetime, etc.)</span><br /><br /></li>
+		<li><a class="a-content" href="https://lpp-viewer.pages.dev/" target="_blank">Simulated Spectrum Generator for Storage Ring Experiments</a><br /><span style="color:gray">(generating revolution (times or frequencies) spectrum for ion in ring via LISECute++ files)</span><br /><br /></li>
 </ul>
 
 
 <div class="gradient-divider"></div>
 
-<p style="text-align:center; color:gray; font-size: 20px; font-weight: bolder;">(<a href="mailto:wangqian2016@impcas.ac.cn">Contact</a> | <a href="https://github.com/NanaVan/signal-tips/issues">Bug Reports</a> | <a href="https://signal-tips.pages.dev">Home</a> | Copyright 2025 Q.Wang)</p>
+<p style="text-align:center; color:gray; font-size: 20px; font-weight: bolder;">(<a class="a-footnote" href="mailto:wangqian2016@impcas.ac.cn">Contact</a> | <a class="a-footnote" href="https://github.com/NanaVan/signal-tips/issues">Bug Reports</a> | <a class="a-footnote" href="https://signal-tips.pages.dev">Home</a> | Copyright 2025 Q.Wang)</p>
 </div>
 </body>
 
